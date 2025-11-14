@@ -2,8 +2,7 @@
 
 ## _This section helps you understand the fundamentals of After-Expand, including installation, scientific basis, and common technical questions._
 
-
-
+![ASS-Expand](https://github.com/user-attachments/assets/514345fd-0438-4bd0-9233-003a1d69a7d8)
 ***
 
 ### _**Q: Can I run Kerbal Space Program and After-Expand on Android, HarmonyOS, or iOS devices?**_
