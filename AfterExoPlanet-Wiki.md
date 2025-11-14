@@ -2,7 +2,7 @@
 
 ## _This section helps you understand the fundamentals of After-Expand, including installation, scientific basis, and common technical questions._
 
-<img width="3861" height="1500" alt="HD-10180system for KSP" src="https://github.com/user-attachments/assets/2fbecd58-de2a-4cf7-9b3a-87e2ed598e0e" />
+
 
 ***
 
