@@ -2,7 +2,7 @@
 
 ## _This section helps you understand the fundamentals of After-Expand, including installation, scientific basis, and common technical questions._
 
-![ASS-Expand](https://github.com/user-attachments/assets/36dd2f12-e81b-474e-8d6c-48dfc318221f)
+![ASS-Expand](https://github.com/user-attachments/assets/b328236e-ee87-4f7d-b9ee-437dc873a6e5)
 ***
 
 ### _
